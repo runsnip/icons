@@ -1,0 +1,2485 @@
+{
+ "$about": "The Vietnamese names of the icons in names.ts (OFFICE-93), each with its evidence. None is verified yet: an icon name is a picker's label, not a term Microsoft's terminology (TBX) or support pages give for an icon, so every one is \"unverified\" until a source is found; when one is, its status becomes \"verified\" and its source is written beside it.",
+ "terms": {
+  "chevron-right": {
+   "en": "Chevron right",
+   "vi": "Dấu mũi tên phải",
+   "status": "unverified"
+  },
+  "chevron-left": {
+   "en": "Chevron left",
+   "vi": "Dấu mũi tên trái",
+   "status": "unverified"
+  },
+  "chevron-down": {
+   "en": "Chevron down",
+   "vi": "Dấu mũi tên xuống",
+   "status": "unverified"
+  },
+  "chevron-up": {
+   "en": "Chevron up",
+   "vi": "Dấu mũi tên lên",
+   "status": "unverified"
+  },
+  "arrow-right": {
+   "en": "Arrow right",
+   "vi": "Mũi tên phải",
+   "status": "unverified"
+  },
+  "arrow-left": {
+   "en": "Arrow left",
+   "vi": "Mũi tên trái",
+   "status": "unverified"
+  },
+  "arrow-down": {
+   "en": "Arrow down",
+   "vi": "Mũi tên xuống",
+   "status": "unverified"
+  },
+  "arrow-up": {
+   "en": "Arrow up",
+   "vi": "Mũi tên lên",
+   "status": "unverified"
+  },
+  "check": {
+   "en": "Check",
+   "vi": "Dấu kiểm",
+   "status": "unverified"
+  },
+  "x": {
+   "en": "Close",
+   "vi": "Đóng",
+   "status": "unverified"
+  },
+  "plus": {
+   "en": "Plus",
+   "vi": "Dấu cộng",
+   "status": "unverified"
+  },
+  "minus": {
+   "en": "Minus",
+   "vi": "Dấu trừ",
+   "status": "unverified"
+  },
+  "menu": {
+   "en": "Menu",
+   "vi": "Menu",
+   "status": "unverified"
+  },
+  "ellipsis": {
+   "en": "More",
+   "vi": "Thêm",
+   "status": "unverified"
+  },
+  "spinner": {
+   "en": "Loading",
+   "vi": "Đang tải",
+   "status": "unverified"
+  },
+  "square": {
+   "en": "Square",
+   "vi": "Hình vuông",
+   "status": "unverified"
+  },
+  "search": {
+   "en": "Search",
+   "vi": "Tìm kiếm",
+   "status": "unverified"
+  },
+  "external": {
+   "en": "External",
+   "vi": "Bên ngoài",
+   "status": "unverified"
+  },
+  "copy": {
+   "en": "Copy",
+   "vi": "Sao chép",
+   "status": "unverified"
+  },
+  "trash": {
+   "en": "Trash",
+   "vi": "Thùng rác",
+   "status": "unverified"
+  },
+  "download": {
+   "en": "Download",
+   "vi": "Tải xuống",
+   "status": "unverified"
+  },
+  "upload": {
+   "en": "Upload",
+   "vi": "Tải lên",
+   "status": "unverified"
+  },
+  "external-link": {
+   "en": "External link",
+   "vi": "Liên kết ngoài",
+   "status": "unverified"
+  },
+  "pencil": {
+   "en": "Pencil",
+   "vi": "Bút chì",
+   "status": "unverified"
+  },
+  "save": {
+   "en": "Save",
+   "vi": "Lưu",
+   "status": "unverified"
+  },
+  "eraser": {
+   "en": "Eraser",
+   "vi": "Tẩy",
+   "status": "unverified"
+  },
+  "refresh-cw": {
+   "en": "Refresh",
+   "vi": "Làm mới",
+   "status": "unverified"
+  },
+  "rotate-ccw": {
+   "en": "Rotate left",
+   "vi": "Xoay trái",
+   "status": "unverified"
+  },
+  "rotate-cw": {
+   "en": "Rotate right",
+   "vi": "Xoay phải",
+   "status": "unverified"
+  },
+  "undo2": {
+   "en": "Undo",
+   "vi": "Hoàn tác",
+   "status": "unverified"
+  },
+  "redo2": {
+   "en": "Redo",
+   "vi": "Làm lại",
+   "status": "unverified"
+  },
+  "scissors": {
+   "en": "Scissors",
+   "vi": "Kéo",
+   "status": "unverified"
+  },
+  "clipboard": {
+   "en": "Clipboard",
+   "vi": "Bảng tạm",
+   "status": "unverified"
+  },
+  "clipboard-paste": {
+   "en": "Paste",
+   "vi": "Dán",
+   "status": "unverified"
+  },
+  "pin": {
+   "en": "Pin",
+   "vi": "Ghim",
+   "status": "unverified"
+  },
+  "fold-vertical": {
+   "en": "Fold",
+   "vi": "Gập",
+   "status": "unverified"
+  },
+  "wrap-text": {
+   "en": "Wrap text",
+   "vi": "Ngắt dòng văn bản",
+   "status": "unverified"
+  },
+  "link": {
+   "en": "Link",
+   "vi": "Liên kết",
+   "status": "unverified"
+  },
+  "paperclip": {
+   "en": "Paperclip",
+   "vi": "Kẹp giấy",
+   "status": "unverified"
+  },
+  "log-out": {
+   "en": "Sign out",
+   "vi": "Đăng xuất",
+   "status": "unverified"
+  },
+  "maximize": {
+   "en": "Maximize",
+   "vi": "Phóng to",
+   "status": "unverified"
+  },
+  "minimize": {
+   "en": "Minimize",
+   "vi": "Thu nhỏ",
+   "status": "unverified"
+  },
+  "panel-left-close": {
+   "en": "Close left panel",
+   "vi": "Đóng ngăn trái",
+   "status": "unverified"
+  },
+  "panel-left-open": {
+   "en": "Open left panel",
+   "vi": "Mở ngăn trái",
+   "status": "unverified"
+  },
+  "square-arrow-out-up-right": {
+   "en": "Open in new window",
+   "vi": "Mở trong cửa sổ mới",
+   "status": "unverified"
+  },
+  "triangle-alert": {
+   "en": "Warning",
+   "vi": "Cảnh báo",
+   "status": "unverified"
+  },
+  "info": {
+   "en": "Information",
+   "vi": "Thông tin",
+   "status": "unverified"
+  },
+  "circle-check": {
+   "en": "Done",
+   "vi": "Hoàn tất",
+   "status": "unverified"
+  },
+  "octagon-x": {
+   "en": "Stop",
+   "vi": "Dừng",
+   "status": "unverified"
+  },
+  "ban": {
+   "en": "Not allowed",
+   "vi": "Không được phép",
+   "status": "unverified"
+  },
+  "lock": {
+   "en": "Lock",
+   "vi": "Khóa",
+   "status": "unverified"
+  },
+  "key-round": {
+   "en": "Key",
+   "vi": "Chìa khóa",
+   "status": "unverified"
+  },
+  "shield": {
+   "en": "Shield",
+   "vi": "Khiên",
+   "status": "unverified"
+  },
+  "shield-alert": {
+   "en": "Security alert",
+   "vi": "Cảnh báo bảo mật",
+   "status": "unverified"
+  },
+  "shield-plus": {
+   "en": "Add protection",
+   "vi": "Thêm bảo vệ",
+   "status": "unverified"
+  },
+  "sparkles": {
+   "en": "Sparkles",
+   "vi": "Lấp lánh",
+   "status": "unverified"
+  },
+  "star": {
+   "en": "Star",
+   "vi": "Ngôi sao",
+   "status": "unverified"
+  },
+  "lightbulb": {
+   "en": "Light bulb",
+   "vi": "Bóng đèn",
+   "status": "unverified"
+  },
+  "eye": {
+   "en": "Eye",
+   "vi": "Con mắt",
+   "status": "unverified"
+  },
+  "clock": {
+   "en": "Clock",
+   "vi": "Đồng hồ",
+   "status": "unverified"
+  },
+  "gauge": {
+   "en": "Gauge",
+   "vi": "Đồng hồ đo",
+   "status": "unverified"
+  },
+  "gem": {
+   "en": "Gem",
+   "vi": "Đá quý",
+   "status": "unverified"
+  },
+  "home": {
+   "en": "Home",
+   "vi": "Trang chủ",
+   "status": "unverified"
+  },
+  "user-round": {
+   "en": "Person",
+   "vi": "Người",
+   "status": "unverified"
+  },
+  "users": {
+   "en": "People",
+   "vi": "Mọi người",
+   "status": "unverified"
+  },
+  "mail": {
+   "en": "Mail",
+   "vi": "Thư",
+   "status": "unverified"
+  },
+  "message-square": {
+   "en": "Message",
+   "vi": "Tin nhắn",
+   "status": "unverified"
+  },
+  "bot": {
+   "en": "Bot",
+   "vi": "Bot",
+   "status": "unverified"
+  },
+  "bug": {
+   "en": "Bug",
+   "vi": "Lỗi phần mềm",
+   "status": "unverified"
+  },
+  "book-open": {
+   "en": "Open book",
+   "vi": "Sách mở",
+   "status": "unverified"
+  },
+  "library": {
+   "en": "Library",
+   "vi": "Thư viện",
+   "status": "unverified"
+  },
+  "credit-card": {
+   "en": "Credit card",
+   "vi": "Thẻ tín dụng",
+   "status": "unverified"
+  },
+  "tag": {
+   "en": "Tag",
+   "vi": "Thẻ",
+   "status": "unverified"
+  },
+  "package": {
+   "en": "Package",
+   "vi": "Gói hàng",
+   "status": "unverified"
+  },
+  "archive": {
+   "en": "Archive",
+   "vi": "Lưu trữ",
+   "status": "unverified"
+  },
+  "map": {
+   "en": "Map",
+   "vi": "Bản đồ",
+   "status": "unverified"
+  },
+  "life-buoy": {
+   "en": "Life buoy",
+   "vi": "Phao cứu sinh",
+   "status": "unverified"
+  },
+  "wrench": {
+   "en": "Wrench",
+   "vi": "Cờ lê",
+   "status": "unverified"
+  },
+  "plug": {
+   "en": "Plug",
+   "vi": "Phích cắm",
+   "status": "unverified"
+  },
+  "plug-zap": {
+   "en": "Power plug",
+   "vi": "Phích cắm điện",
+   "status": "unverified"
+  },
+  "server": {
+   "en": "Server",
+   "vi": "Máy chủ",
+   "status": "unverified"
+  },
+  "cloud": {
+   "en": "Cloud",
+   "vi": "Đám mây",
+   "status": "unverified"
+  },
+  "globe": {
+   "en": "Globe",
+   "vi": "Quả địa cầu",
+   "status": "unverified"
+  },
+  "monitor": {
+   "en": "Monitor",
+   "vi": "Màn hình",
+   "status": "unverified"
+  },
+  "tablet": {
+   "en": "Tablet",
+   "vi": "Máy tính bảng",
+   "status": "unverified"
+  },
+  "smartphone": {
+   "en": "Smartphone",
+   "vi": "Điện thoại thông minh",
+   "status": "unverified"
+  },
+  "terminal": {
+   "en": "Terminal",
+   "vi": "Cửa sổ lệnh",
+   "status": "unverified"
+  },
+  "code": {
+   "en": "Code",
+   "vi": "Mã",
+   "status": "unverified"
+  },
+  "settings": {
+   "en": "Settings",
+   "vi": "Cài đặt",
+   "status": "unverified"
+  },
+  "file-text": {
+   "en": "Text file",
+   "vi": "Tệp văn bản",
+   "status": "unverified"
+  },
+  "file-plus": {
+   "en": "New file",
+   "vi": "Tệp mới",
+   "status": "unverified"
+  },
+  "file-minus": {
+   "en": "Remove file",
+   "vi": "Bỏ tệp",
+   "status": "unverified"
+  },
+  "file-pen": {
+   "en": "Edit file",
+   "vi": "Sửa tệp",
+   "status": "unverified"
+  },
+  "file-search": {
+   "en": "Find in files",
+   "vi": "Tìm trong tệp",
+   "status": "unverified"
+  },
+  "file-code": {
+   "en": "Code file",
+   "vi": "Tệp mã",
+   "status": "unverified"
+  },
+  "file-video": {
+   "en": "Video file",
+   "vi": "Tệp video",
+   "status": "unverified"
+  },
+  "folder": {
+   "en": "Folder",
+   "vi": "Thư mục",
+   "status": "unverified"
+  },
+  "folder-plus": {
+   "en": "New folder",
+   "vi": "Thư mục mới",
+   "status": "unverified"
+  },
+  "folder-cog": {
+   "en": "Folder settings",
+   "vi": "Cài đặt thư mục",
+   "status": "unverified"
+  },
+  "folders": {
+   "en": "Folders",
+   "vi": "Các thư mục",
+   "status": "unverified"
+  },
+  "folder-tree": {
+   "en": "Folder tree",
+   "vi": "Cây thư mục",
+   "status": "unverified"
+  },
+  "image": {
+   "en": "Picture",
+   "vi": "Ảnh",
+   "status": "unverified"
+  },
+  "image-play": {
+   "en": "Animated picture",
+   "vi": "Ảnh động",
+   "status": "unverified"
+  },
+  "music": {
+   "en": "Music",
+   "vi": "Âm nhạc",
+   "status": "unverified"
+  },
+  "captions": {
+   "en": "Captions",
+   "vi": "Phụ đề",
+   "status": "unverified"
+  },
+  "bold": {
+   "en": "Bold",
+   "vi": "Đậm",
+   "status": "unverified"
+  },
+  "italic": {
+   "en": "Italic",
+   "vi": "Nghiêng",
+   "status": "unverified"
+  },
+  "underline": {
+   "en": "Underline",
+   "vi": "Gạch dưới",
+   "status": "unverified"
+  },
+  "strikethrough": {
+   "en": "Strikethrough",
+   "vi": "Gạch ngang",
+   "status": "unverified"
+  },
+  "heading2": {
+   "en": "Heading 2",
+   "vi": "Đầu đề 2",
+   "status": "unverified"
+  },
+  "quote": {
+   "en": "Quote",
+   "vi": "Trích dẫn",
+   "status": "unverified"
+  },
+  "list": {
+   "en": "List",
+   "vi": "Danh sách",
+   "status": "unverified"
+  },
+  "list-ordered": {
+   "en": "Numbered list",
+   "vi": "Danh sách đánh số",
+   "status": "unverified"
+  },
+  "lightbulb-outline": {
+   "en": "Light bulb (outline)",
+   "vi": "Bóng đèn (viền)",
+   "status": "unverified"
+  },
+  "square-outline": {
+   "en": "Square (outline)",
+   "vi": "Hình vuông (viền)",
+   "status": "unverified"
+  },
+  "star-outline": {
+   "en": "Star (outline)",
+   "vi": "Ngôi sao (viền)",
+   "status": "unverified"
+  },
+  "lock-outline": {
+   "en": "Lock (outline)",
+   "vi": "Khóa (viền)",
+   "status": "unverified"
+  },
+  "unlock-outline": {
+   "en": "Unlock (outline)",
+   "vi": "Mở khóa (viền)",
+   "status": "unverified"
+  },
+  "folder-outline": {
+   "en": "Folder (outline)",
+   "vi": "Thư mục (viền)",
+   "status": "unverified"
+  },
+  "cloud-outline": {
+   "en": "Cloud (outline)",
+   "vi": "Đám mây (viền)",
+   "status": "unverified"
+  },
+  "pin-outline": {
+   "en": "Pin (outline)",
+   "vi": "Ghim (viền)",
+   "status": "unverified"
+  },
+  "folders-outline": {
+   "en": "Folders (outline)",
+   "vi": "Các thư mục (viền)",
+   "status": "unverified"
+  },
+  "trash-outline": {
+   "en": "Trash (outline)",
+   "vi": "Thùng rác (viền)",
+   "status": "unverified"
+  },
+  "pencil-outline": {
+   "en": "Pencil (outline)",
+   "vi": "Bút chì (viền)",
+   "status": "unverified"
+  },
+  "shield-outline": {
+   "en": "Shield (outline)",
+   "vi": "Khiên (viền)",
+   "status": "unverified"
+  },
+  "bug-outline": {
+   "en": "Bug (outline)",
+   "vi": "Lỗi phần mềm (viền)",
+   "status": "unverified"
+  },
+  "wrench-outline": {
+   "en": "Wrench (outline)",
+   "vi": "Cờ lê (viền)",
+   "status": "unverified"
+  },
+  "plug-outline": {
+   "en": "Plug (outline)",
+   "vi": "Phích cắm (viền)",
+   "status": "unverified"
+  },
+  "book-open-outline": {
+   "en": "Open book (outline)",
+   "vi": "Sách mở (viền)",
+   "status": "unverified"
+  },
+  "sparkles-outline": {
+   "en": "Sparkles (outline)",
+   "vi": "Lấp lánh (viền)",
+   "status": "unverified"
+  },
+  "accessibility": {
+   "en": "Accessibility",
+   "vi": "Trợ năng",
+   "status": "unverified"
+  },
+  "qr-code": {
+   "en": "QR code",
+   "vi": "Mã QR",
+   "status": "unverified"
+  },
+  "scan": {
+   "en": "Scan",
+   "vi": "Quét",
+   "status": "unverified"
+  },
+  "fingerprint": {
+   "en": "Fingerprint",
+   "vi": "Vân tay",
+   "status": "unverified"
+  },
+  "face-id": {
+   "en": "Face recognition",
+   "vi": "Nhận diện khuôn mặt",
+   "status": "unverified"
+  },
+  "wifi": {
+   "en": "Wi-Fi",
+   "vi": "Wi-Fi",
+   "status": "unverified"
+  },
+  "wifi-off": {
+   "en": "Wi-Fi off",
+   "vi": "Tắt Wi-Fi",
+   "status": "unverified"
+  },
+  "camera": {
+   "en": "Camera",
+   "vi": "Máy ảnh",
+   "status": "unverified"
+  },
+  "hard-drive": {
+   "en": "Hard drive",
+   "vi": "Ổ cứng",
+   "status": "unverified"
+  },
+  "shield-check": {
+   "en": "Protected",
+   "vi": "Được bảo vệ",
+   "status": "unverified"
+  },
+  "cloud-download": {
+   "en": "Download from cloud",
+   "vi": "Tải xuống từ đám mây",
+   "status": "unverified"
+  },
+  "cloud-off": {
+   "en": "Offline",
+   "vi": "Ngoại tuyến",
+   "status": "unverified"
+  },
+  "table": {
+   "en": "Table",
+   "vi": "Bảng",
+   "status": "unverified"
+  },
+  "shapes": {
+   "en": "Shapes",
+   "vi": "Hình dạng",
+   "status": "unverified"
+  },
+  "text-box": {
+   "en": "Text box",
+   "vi": "Hộp văn bản",
+   "status": "unverified"
+  },
+  "equation": {
+   "en": "Equation",
+   "vi": "Phương trình",
+   "status": "unverified"
+  },
+  "symbol": {
+   "en": "Symbol",
+   "vi": "Ký hiệu",
+   "status": "unverified"
+  },
+  "emoji": {
+   "en": "Emoji",
+   "vi": "Biểu tượng cảm xúc",
+   "status": "unverified"
+  },
+  "calendar": {
+   "en": "Calendar",
+   "vi": "Lịch",
+   "status": "unverified"
+  },
+  "date-time": {
+   "en": "Date and time",
+   "vi": "Ngày và giờ",
+   "status": "unverified"
+  },
+  "header": {
+   "en": "Header",
+   "vi": "Đầu trang",
+   "status": "unverified"
+  },
+  "footer": {
+   "en": "Footer",
+   "vi": "Chân trang",
+   "status": "unverified"
+  },
+  "page-number": {
+   "en": "Page number",
+   "vi": "Số trang",
+   "status": "unverified"
+  },
+  "footnote": {
+   "en": "Footnote",
+   "vi": "Cước chú",
+   "status": "unverified"
+  },
+  "bookmark": {
+   "en": "Bookmark",
+   "vi": "Dấu trang",
+   "status": "unverified"
+  },
+  "table-of-contents": {
+   "en": "Table of contents",
+   "vi": "Mục lục",
+   "status": "unverified"
+  },
+  "unlink": {
+   "en": "Remove link",
+   "vi": "Loại bỏ liên kết",
+   "status": "unverified"
+  },
+  "image-plus": {
+   "en": "Insert picture",
+   "vi": "Chèn ảnh",
+   "status": "unverified"
+  },
+  "watermark": {
+   "en": "Watermark",
+   "vi": "Hình mờ",
+   "status": "unverified"
+  },
+  "section-break": {
+   "en": "Section break",
+   "vi": "Ngắt phần",
+   "status": "unverified"
+  },
+  "portrait-page": {
+   "en": "Portrait page",
+   "vi": "Trang dọc",
+   "status": "unverified"
+  },
+  "landscape-page": {
+   "en": "Landscape page",
+   "vi": "Trang ngang",
+   "status": "unverified"
+  },
+  "margins": {
+   "en": "Margins",
+   "vi": "Lề",
+   "status": "unverified"
+  },
+  "page-size": {
+   "en": "Page size",
+   "vi": "Kích cỡ trang",
+   "status": "unverified"
+  },
+  "ruler": {
+   "en": "Ruler",
+   "vi": "Thước",
+   "status": "unverified"
+  },
+  "zoom-in": {
+   "en": "Zoom in",
+   "vi": "Phóng to",
+   "status": "unverified"
+  },
+  "zoom-out": {
+   "en": "Zoom out",
+   "vi": "Thu nhỏ",
+   "status": "unverified"
+  },
+  "fit-width": {
+   "en": "Fit to width",
+   "vi": "Vừa chiều rộng",
+   "status": "unverified"
+  },
+  "fit-page": {
+   "en": "Fit to page",
+   "vi": "Vừa trang",
+   "status": "unverified"
+  },
+  "print": {
+   "en": "Print",
+   "vi": "In",
+   "status": "unverified"
+  },
+  "export": {
+   "en": "Export",
+   "vi": "Xuất",
+   "status": "unverified"
+  },
+  "import": {
+   "en": "Import",
+   "vi": "Nhập",
+   "status": "unverified"
+  },
+  "folder-open": {
+   "en": "Open folder",
+   "vi": "Mở thư mục",
+   "status": "unverified"
+  },
+  "save-as": {
+   "en": "Save as",
+   "vi": "Lưu dưới dạng",
+   "status": "unverified"
+  },
+  "replace": {
+   "en": "Replace",
+   "vi": "Thay thế",
+   "status": "unverified"
+  },
+  "spell-check": {
+   "en": "Spelling",
+   "vi": "Chính tả",
+   "status": "unverified"
+  },
+  "word-count": {
+   "en": "Word count",
+   "vi": "Đếm từ",
+   "status": "unverified"
+  },
+  "track-changes": {
+   "en": "Track changes",
+   "vi": "Theo dõi thay đổi",
+   "status": "unverified"
+  },
+  "accept-change": {
+   "en": "Accept change",
+   "vi": "Chấp nhận thay đổi",
+   "status": "unverified"
+  },
+  "reject-change": {
+   "en": "Reject change",
+   "vi": "Từ chối thay đổi",
+   "status": "unverified"
+  },
+  "history": {
+   "en": "History",
+   "vi": "Lịch sử",
+   "status": "unverified"
+  },
+  "signature": {
+   "en": "Signature",
+   "vi": "Chữ ký",
+   "status": "unverified"
+  },
+  "endnote": {
+   "en": "Endnote",
+   "vi": "Chú thích cuối",
+   "status": "unverified"
+  },
+  "different-first-page": {
+   "en": "Different first page",
+   "vi": "Trang đầu khác",
+   "status": "unverified"
+  },
+  "odd-even-pages": {
+   "en": "Odd and even pages",
+   "vi": "Trang lẻ và chẵn",
+   "status": "unverified"
+  },
+  "line-numbers": {
+   "en": "Line numbers",
+   "vi": "Số dòng",
+   "status": "unverified"
+  },
+  "suppress-line-numbers": {
+   "en": "No line numbers",
+   "vi": "Bỏ số dòng",
+   "status": "unverified"
+  },
+  "delete-table": {
+   "en": "Delete table",
+   "vi": "Xóa bảng",
+   "status": "unverified"
+  },
+  "insert-caption": {
+   "en": "Insert caption",
+   "vi": "Chèn chú thích",
+   "status": "unverified"
+  },
+  "cross-reference": {
+   "en": "Cross-reference",
+   "vi": "Tham chiếu chéo",
+   "status": "unverified"
+  },
+  "show-markup": {
+   "en": "Show markup",
+   "vi": "Hiện đánh dấu",
+   "status": "unverified"
+  },
+  "table-header-row": {
+   "en": "Header row",
+   "vi": "Hàng đầu đề",
+   "status": "unverified"
+  },
+  "table-total-row": {
+   "en": "Total row",
+   "vi": "Hàng tổng",
+   "status": "unverified"
+  },
+  "table-banded-rows": {
+   "en": "Banded rows",
+   "vi": "Hàng có dải màu",
+   "status": "unverified"
+  },
+  "table-first-column": {
+   "en": "First column",
+   "vi": "Cột đầu tiên",
+   "status": "unverified"
+  },
+  "table-last-column": {
+   "en": "Last column",
+   "vi": "Cột cuối cùng",
+   "status": "unverified"
+  },
+  "table-banded-columns": {
+   "en": "Banded columns",
+   "vi": "Cột có dải màu",
+   "status": "unverified"
+  },
+  "repeat-header-rows": {
+   "en": "Repeat header rows",
+   "vi": "Lặp lại hàng đầu đề",
+   "status": "unverified"
+  },
+  "column-break": {
+   "en": "Column break",
+   "vi": "Ngắt cột",
+   "status": "unverified"
+  },
+  "orientation": {
+   "en": "Orientation",
+   "vi": "Hướng",
+   "status": "unverified"
+  },
+  "line-style": {
+   "en": "Line style",
+   "vi": "Kiểu đường",
+   "status": "unverified"
+  },
+  "line-weight": {
+   "en": "Line weight",
+   "vi": "Độ dày đường",
+   "status": "unverified"
+  },
+  "repeating-section": {
+   "en": "Repeating section",
+   "vi": "Phần lặp lại",
+   "status": "unverified"
+  },
+  "merge-field": {
+   "en": "Merge field",
+   "vi": "Trường phối",
+   "status": "unverified"
+  },
+  "superscript": {
+   "en": "Superscript",
+   "vi": "Chỉ số trên",
+   "status": "unverified"
+  },
+  "subscript": {
+   "en": "Subscript",
+   "vi": "Chỉ số dưới",
+   "status": "unverified"
+  },
+  "font-color": {
+   "en": "Font color",
+   "vi": "Màu phông",
+   "status": "unverified"
+  },
+  "highlighter": {
+   "en": "Highlighter",
+   "vi": "Bút tô sáng",
+   "status": "unverified"
+  },
+  "clear-formatting": {
+   "en": "Clear formatting",
+   "vi": "Xóa định dạng",
+   "status": "unverified"
+  },
+  "font-size-increase": {
+   "en": "Increase font size",
+   "vi": "Tăng cỡ phông",
+   "status": "unverified"
+  },
+  "font-size-decrease": {
+   "en": "Decrease font size",
+   "vi": "Giảm cỡ phông",
+   "status": "unverified"
+  },
+  "change-case": {
+   "en": "Change case",
+   "vi": "Đổi kiểu chữ",
+   "status": "unverified"
+  },
+  "letter-spacing": {
+   "en": "Character spacing",
+   "vi": "Giãn cách ký tự",
+   "status": "unverified"
+  },
+  "align-justify": {
+   "en": "Justify",
+   "vi": "Căn đều",
+   "status": "unverified"
+  },
+  "indent-increase": {
+   "en": "Increase indent",
+   "vi": "Tăng thụt lề",
+   "status": "unverified"
+  },
+  "indent-decrease": {
+   "en": "Decrease indent",
+   "vi": "Giảm thụt lề",
+   "status": "unverified"
+  },
+  "line-spacing": {
+   "en": "Line spacing",
+   "vi": "Giãn cách dòng",
+   "status": "unverified"
+  },
+  "paragraph-spacing": {
+   "en": "Paragraph spacing",
+   "vi": "Giãn cách đoạn",
+   "status": "unverified"
+  },
+  "pilcrow": {
+   "en": "Paragraph mark",
+   "vi": "Dấu đoạn văn",
+   "status": "unverified"
+  },
+  "paragraph-ltr": {
+   "en": "Left-to-right paragraph",
+   "vi": "Đoạn văn từ trái sang phải",
+   "status": "unverified"
+  },
+  "paragraph-rtl": {
+   "en": "Right-to-left paragraph",
+   "vi": "Đoạn văn từ phải sang trái",
+   "status": "unverified"
+  },
+  "list-checks": {
+   "en": "Checklist",
+   "vi": "Danh sách kiểm",
+   "status": "unverified"
+  },
+  "list-nested": {
+   "en": "Multilevel list",
+   "vi": "Danh sách đa cấp",
+   "status": "unverified"
+  },
+  "heading1": {
+   "en": "Heading 1",
+   "vi": "Đầu đề 1",
+   "status": "unverified"
+  },
+  "heading3": {
+   "en": "Heading 3",
+   "vi": "Đầu đề 3",
+   "status": "unverified"
+  },
+  "code-block": {
+   "en": "Code block",
+   "vi": "Khối mã",
+   "status": "unverified"
+  },
+  "horizontal-rule": {
+   "en": "Horizontal line",
+   "vi": "Đường kẻ ngang",
+   "status": "unverified"
+  },
+  "format-painter": {
+   "en": "Format painter",
+   "vi": "Sao chép định dạng",
+   "status": "unverified"
+  },
+  "heading4": {
+   "en": "Heading 4",
+   "vi": "Đầu đề 4",
+   "status": "unverified"
+  },
+  "heading5": {
+   "en": "Heading 5",
+   "vi": "Đầu đề 5",
+   "status": "unverified"
+  },
+  "heading6": {
+   "en": "Heading 6",
+   "vi": "Đầu đề 6",
+   "status": "unverified"
+  },
+  "drop-cap": {
+   "en": "Drop cap",
+   "vi": "Chữ hoa đầu đoạn",
+   "status": "unverified"
+  },
+  "hyphenation": {
+   "en": "Hyphenation",
+   "vi": "Gạch nối",
+   "status": "unverified"
+  },
+  "styles": {
+   "en": "Styles",
+   "vi": "Kiểu",
+   "status": "unverified"
+  },
+  "new-style": {
+   "en": "New style",
+   "vi": "Kiểu mới",
+   "status": "unverified"
+  },
+  "new-slide": {
+   "en": "New slide",
+   "vi": "Trang chiếu mới",
+   "status": "unverified"
+  },
+  "slide-layout": {
+   "en": "Slide layout",
+   "vi": "Bố trí trang chiếu",
+   "status": "unverified"
+  },
+  "theme": {
+   "en": "Theme",
+   "vi": "Chủ đề",
+   "status": "unverified"
+  },
+  "slide-background": {
+   "en": "Slide background",
+   "vi": "Nền trang chiếu",
+   "status": "unverified"
+  },
+  "transition": {
+   "en": "Transition",
+   "vi": "Chuyển tiếp",
+   "status": "unverified"
+  },
+  "apply-to-all": {
+   "en": "Apply to all",
+   "vi": "Áp dụng cho tất cả",
+   "status": "unverified"
+  },
+  "on-mouse-click": {
+   "en": "On mouse click",
+   "vi": "Khi bấm chuột",
+   "status": "unverified"
+  },
+  "animation": {
+   "en": "Animation",
+   "vi": "Hoạt hình",
+   "status": "unverified"
+  },
+  "animation-painter": {
+   "en": "Animation painter",
+   "vi": "Sao chép hoạt hình",
+   "status": "unverified"
+  },
+  "present": {
+   "en": "Present",
+   "vi": "Trình chiếu",
+   "status": "unverified"
+  },
+  "present-from-start": {
+   "en": "Present from beginning",
+   "vi": "Trình chiếu từ đầu",
+   "status": "unverified"
+  },
+  "presenter-view": {
+   "en": "Presenter view",
+   "vi": "Dạng xem người trình bày",
+   "status": "unverified"
+  },
+  "slide-sorter": {
+   "en": "Slide sorter",
+   "vi": "Sắp xếp trang chiếu",
+   "status": "unverified"
+  },
+  "speaker-notes": {
+   "en": "Speaker notes",
+   "vi": "Ghi chú của diễn giả",
+   "status": "unverified"
+  },
+  "hide-slide": {
+   "en": "Hide slide",
+   "vi": "Ẩn trang chiếu",
+   "status": "unverified"
+  },
+  "shape-rectangle": {
+   "en": "Rectangle",
+   "vi": "Hình chữ nhật",
+   "status": "unverified"
+  },
+  "shape-ellipse": {
+   "en": "Oval",
+   "vi": "Hình bầu dục",
+   "status": "unverified"
+  },
+  "shape-triangle": {
+   "en": "Triangle",
+   "vi": "Tam giác",
+   "status": "unverified"
+  },
+  "shape-arrow": {
+   "en": "Arrow",
+   "vi": "Mũi tên",
+   "status": "unverified"
+  },
+  "shape-star": {
+   "en": "Star shape",
+   "vi": "Hình ngôi sao",
+   "status": "unverified"
+  },
+  "shape-line": {
+   "en": "Line",
+   "vi": "Đường thẳng",
+   "status": "unverified"
+  },
+  "connector": {
+   "en": "Connector",
+   "vi": "Đường nối",
+   "status": "unverified"
+  },
+  "bring-forward": {
+   "en": "Bring forward",
+   "vi": "Đưa lên trên",
+   "status": "unverified"
+  },
+  "send-backward": {
+   "en": "Send backward",
+   "vi": "Đưa xuống dưới",
+   "status": "unverified"
+  },
+  "bring-to-front": {
+   "en": "Bring to front",
+   "vi": "Đưa lên trên cùng",
+   "status": "unverified"
+  },
+  "send-to-back": {
+   "en": "Send to back",
+   "vi": "Đưa xuống dưới cùng",
+   "status": "unverified"
+  },
+  "group": {
+   "en": "Group",
+   "vi": "Nhóm",
+   "status": "unverified"
+  },
+  "ungroup": {
+   "en": "Ungroup",
+   "vi": "Rã nhóm",
+   "status": "unverified"
+  },
+  "align-objects-left": {
+   "en": "Align left",
+   "vi": "Căn trái",
+   "status": "unverified"
+  },
+  "align-objects-center": {
+   "en": "Align center",
+   "vi": "Căn giữa",
+   "status": "unverified"
+  },
+  "align-objects-right": {
+   "en": "Align right",
+   "vi": "Căn phải",
+   "status": "unverified"
+  },
+  "align-objects-top": {
+   "en": "Align top",
+   "vi": "Căn trên",
+   "status": "unverified"
+  },
+  "align-objects-middle": {
+   "en": "Align middle",
+   "vi": "Căn giữa theo chiều dọc",
+   "status": "unverified"
+  },
+  "align-objects-bottom": {
+   "en": "Align bottom",
+   "vi": "Căn dưới",
+   "status": "unverified"
+  },
+  "distribute-horizontal": {
+   "en": "Distribute horizontally",
+   "vi": "Phân phối theo chiều ngang",
+   "status": "unverified"
+  },
+  "distribute-vertical": {
+   "en": "Distribute vertically",
+   "vi": "Phân phối theo chiều dọc",
+   "status": "unverified"
+  },
+  "flip-horizontal": {
+   "en": "Flip horizontal",
+   "vi": "Lật ngang",
+   "status": "unverified"
+  },
+  "flip-vertical": {
+   "en": "Flip vertical",
+   "vi": "Lật dọc",
+   "status": "unverified"
+  },
+  "crop": {
+   "en": "Crop",
+   "vi": "Cắt xén",
+   "status": "unverified"
+  },
+  "rotate-object": {
+   "en": "Rotate",
+   "vi": "Xoay",
+   "status": "unverified"
+  },
+  "laser-pointer": {
+   "en": "Laser pointer",
+   "vi": "Bút laser",
+   "status": "unverified"
+  },
+  "shape-outline": {
+   "en": "Shape outline",
+   "vi": "Viền hình",
+   "status": "unverified"
+  },
+  "shape-fill": {
+   "en": "Shape fill",
+   "vi": "Tô hình",
+   "status": "unverified"
+  },
+  "gradient": {
+   "en": "Gradient",
+   "vi": "Chuyển màu",
+   "status": "unverified"
+  },
+  "border-all": {
+   "en": "All borders",
+   "vi": "Tất cả viền",
+   "status": "unverified"
+  },
+  "border-outer": {
+   "en": "Outside borders",
+   "vi": "Viền ngoài",
+   "status": "unverified"
+  },
+  "border-inner": {
+   "en": "Inside borders",
+   "vi": "Viền trong",
+   "status": "unverified"
+  },
+  "border-top": {
+   "en": "Top border",
+   "vi": "Viền trên",
+   "status": "unverified"
+  },
+  "border-bottom": {
+   "en": "Bottom border",
+   "vi": "Viền dưới",
+   "status": "unverified"
+  },
+  "border-left": {
+   "en": "Left border",
+   "vi": "Viền trái",
+   "status": "unverified"
+  },
+  "border-right": {
+   "en": "Right border",
+   "vi": "Viền phải",
+   "status": "unverified"
+  },
+  "border-none": {
+   "en": "No border",
+   "vi": "Không viền",
+   "status": "unverified"
+  },
+  "merge-cells": {
+   "en": "Merge cells",
+   "vi": "Phối ô",
+   "status": "unverified"
+  },
+  "split-cells": {
+   "en": "Split cells",
+   "vi": "Tách ô",
+   "status": "unverified"
+  },
+  "vertical-align-top": {
+   "en": "Align top",
+   "vi": "Căn trên",
+   "status": "unverified"
+  },
+  "vertical-align-middle": {
+   "en": "Align middle",
+   "vi": "Căn giữa",
+   "status": "unverified"
+  },
+  "vertical-align-bottom": {
+   "en": "Align bottom",
+   "vi": "Căn dưới",
+   "status": "unverified"
+  },
+  "text-rotate": {
+   "en": "Text direction",
+   "vi": "Hướng văn bản",
+   "status": "unverified"
+  },
+  "fill-color": {
+   "en": "Fill color",
+   "vi": "Màu tô",
+   "status": "unverified"
+  },
+  "currency": {
+   "en": "Currency",
+   "vi": "Tiền tệ",
+   "status": "unverified"
+  },
+  "percent": {
+   "en": "Percent",
+   "vi": "Phần trăm",
+   "status": "unverified"
+  },
+  "decimal-increase": {
+   "en": "Increase decimal",
+   "vi": "Tăng số thập phân",
+   "status": "unverified"
+  },
+  "decimal-decrease": {
+   "en": "Decrease decimal",
+   "vi": "Giảm số thập phân",
+   "status": "unverified"
+  },
+  "number-format": {
+   "en": "Number format",
+   "vi": "Định dạng số",
+   "status": "unverified"
+  },
+  "insert-row-above": {
+   "en": "Insert row above",
+   "vi": "Chèn hàng phía trên",
+   "status": "unverified"
+  },
+  "insert-row-below": {
+   "en": "Insert row below",
+   "vi": "Chèn hàng phía dưới",
+   "status": "unverified"
+  },
+  "insert-column-left": {
+   "en": "Insert column left",
+   "vi": "Chèn cột bên trái",
+   "status": "unverified"
+  },
+  "insert-column-right": {
+   "en": "Insert column right",
+   "vi": "Chèn cột bên phải",
+   "status": "unverified"
+  },
+  "delete-row": {
+   "en": "Delete row",
+   "vi": "Xóa hàng",
+   "status": "unverified"
+  },
+  "delete-column": {
+   "en": "Delete column",
+   "vi": "Xóa cột",
+   "status": "unverified"
+  },
+  "freeze-panes": {
+   "en": "Freeze panes",
+   "vi": "Cố định ngăn",
+   "status": "unverified"
+  },
+  "row-height": {
+   "en": "Row height",
+   "vi": "Chiều cao hàng",
+   "status": "unverified"
+  },
+  "column-width": {
+   "en": "Column width",
+   "vi": "Độ rộng cột",
+   "status": "unverified"
+  },
+  "sort-ascending": {
+   "en": "Sort ascending",
+   "vi": "Sắp xếp tăng dần",
+   "status": "unverified"
+  },
+  "sort-descending": {
+   "en": "Sort descending",
+   "vi": "Sắp xếp giảm dần",
+   "status": "unverified"
+  },
+  "filter": {
+   "en": "Filter",
+   "vi": "Bộ lọc",
+   "status": "unverified"
+  },
+  "filter-off": {
+   "en": "Clear filter",
+   "vi": "Xóa bộ lọc",
+   "status": "unverified"
+  },
+  "group-rows": {
+   "en": "Group rows",
+   "vi": "Nhóm hàng",
+   "status": "unverified"
+  },
+  "data-validation": {
+   "en": "Data validation",
+   "vi": "Xác thực dữ liệu",
+   "status": "unverified"
+  },
+  "remove-duplicates": {
+   "en": "Remove duplicates",
+   "vi": "Loại bỏ trùng lặp",
+   "status": "unverified"
+  },
+  "text-to-columns": {
+   "en": "Text to columns",
+   "vi": "Văn bản thành cột",
+   "status": "unverified"
+  },
+  "pivot-table": {
+   "en": "PivotTable",
+   "vi": "PivotTable",
+   "status": "unverified"
+  },
+  "solver": {
+   "en": "Solver",
+   "vi": "Solver",
+   "status": "unverified"
+  },
+  "function": {
+   "en": "Function",
+   "vi": "Hàm",
+   "status": "unverified"
+  },
+  "sum": {
+   "en": "Sum",
+   "vi": "Tổng",
+   "status": "unverified"
+  },
+  "conditional-format": {
+   "en": "Conditional formatting",
+   "vi": "Định dạng có điều kiện",
+   "status": "unverified"
+  },
+  "named-range": {
+   "en": "Named range",
+   "vi": "Phạm vi được đặt tên",
+   "status": "unverified"
+  },
+  "insert-sheet": {
+   "en": "Insert sheet",
+   "vi": "Chèn trang tính",
+   "status": "unverified"
+  },
+  "gridlines": {
+   "en": "Gridlines",
+   "vi": "Đường lưới",
+   "status": "unverified"
+  },
+  "chart-bar": {
+   "en": "Bar chart",
+   "vi": "Biểu đồ thanh",
+   "status": "unverified"
+  },
+  "chart-column": {
+   "en": "Column chart",
+   "vi": "Biểu đồ cột",
+   "status": "unverified"
+  },
+  "chart-line": {
+   "en": "Line chart",
+   "vi": "Biểu đồ đường",
+   "status": "unverified"
+  },
+  "chart-area": {
+   "en": "Area chart",
+   "vi": "Biểu đồ vùng",
+   "status": "unverified"
+  },
+  "chart-pie": {
+   "en": "Pie chart",
+   "vi": "Biểu đồ hình tròn",
+   "status": "unverified"
+  },
+  "chart-doughnut": {
+   "en": "Doughnut chart",
+   "vi": "Biểu đồ vành khuyên",
+   "status": "unverified"
+  },
+  "chart-scatter": {
+   "en": "Scatter chart",
+   "vi": "Biểu đồ phân tán",
+   "status": "unverified"
+  },
+  "chart-radar": {
+   "en": "Radar chart",
+   "vi": "Biểu đồ radar",
+   "status": "unverified"
+  },
+  "chart-combo": {
+   "en": "Combo chart",
+   "vi": "Biểu đồ kết hợp",
+   "status": "unverified"
+  },
+  "chart-data": {
+   "en": "Chart data",
+   "vi": "Dữ liệu biểu đồ",
+   "status": "unverified"
+  },
+  "sparkline": {
+   "en": "Sparkline",
+   "vi": "Biểu đồ thu nhỏ",
+   "status": "unverified"
+  },
+  "video-group": {
+   "en": "Video tools",
+   "vi": "Công cụ video",
+   "status": "unverified"
+  },
+  "image-group": {
+   "en": "Picture tools",
+   "vi": "Công cụ ảnh",
+   "status": "unverified"
+  },
+  "audio-group": {
+   "en": "Audio tools",
+   "vi": "Công cụ âm thanh",
+   "status": "unverified"
+  },
+  "pdf-group": {
+   "en": "PDF tools",
+   "vi": "Công cụ PDF",
+   "status": "unverified"
+  },
+  "animate-group": {
+   "en": "Animation tools",
+   "vi": "Công cụ hoạt hình",
+   "status": "unverified"
+  },
+  "subtitle-group": {
+   "en": "Subtitle tools",
+   "vi": "Công cụ phụ đề",
+   "status": "unverified"
+  },
+  "queue": {
+   "en": "Queue",
+   "vi": "Hàng đợi",
+   "status": "unverified"
+  },
+  "pro": {
+   "en": "Pro",
+   "vi": "Pro",
+   "status": "unverified"
+  },
+  "video-shrink": {
+   "en": "Compress video",
+   "vi": "Nén video",
+   "status": "unverified"
+  },
+  "fit-size": {
+   "en": "Fit to size",
+   "vi": "Vừa kích cỡ",
+   "status": "unverified"
+  },
+  "trim": {
+   "en": "Trim",
+   "vi": "Cắt bớt",
+   "status": "unverified"
+  },
+  "convert": {
+   "en": "Convert",
+   "vi": "Chuyển đổi",
+   "status": "unverified"
+  },
+  "video-to-gif": {
+   "en": "Video to GIF",
+   "vi": "Video thành GIF",
+   "status": "unverified"
+  },
+  "resize": {
+   "en": "Resize",
+   "vi": "Đổi kích cỡ",
+   "status": "unverified"
+  },
+  "mute": {
+   "en": "Mute",
+   "vi": "Tắt tiếng",
+   "status": "unverified"
+  },
+  "image-shrink": {
+   "en": "Compress picture",
+   "vi": "Nén ảnh",
+   "status": "unverified"
+  },
+  "longest-edge": {
+   "en": "Longest edge",
+   "vi": "Cạnh dài nhất",
+   "status": "unverified"
+  },
+  "strip-data": {
+   "en": "Remove metadata",
+   "vi": "Loại bỏ siêu dữ liệu",
+   "status": "unverified"
+  },
+  "audio-shrink": {
+   "en": "Compress audio",
+   "vi": "Nén âm thanh",
+   "status": "unverified"
+  },
+  "voice": {
+   "en": "Voice",
+   "vi": "Giọng nói",
+   "status": "unverified"
+  },
+  "pdf-shrink": {
+   "en": "Compress PDF",
+   "vi": "Nén PDF",
+   "status": "unverified"
+  },
+  "grayscale": {
+   "en": "Grayscale",
+   "vi": "Mức xám",
+   "status": "unverified"
+  },
+  "make-animation": {
+   "en": "Make animation",
+   "vi": "Tạo ảnh động",
+   "status": "unverified"
+  },
+  "write-subtitles": {
+   "en": "Write subtitles",
+   "vi": "Viết phụ đề",
+   "status": "unverified"
+  },
+  "transcribe": {
+   "en": "Transcribe",
+   "vi": "Chép lời",
+   "status": "unverified"
+  },
+  "burn-in": {
+   "en": "Burn in subtitles",
+   "vi": "Ghép phụ đề vào video",
+   "status": "unverified"
+  },
+  "subtitle-track": {
+   "en": "Subtitle track",
+   "vi": "Rãnh phụ đề",
+   "status": "unverified"
+  },
+  "tools": {
+   "en": "Tools",
+   "vi": "Công cụ",
+   "status": "unverified"
+  },
+  "play": {
+   "en": "Play",
+   "vi": "Phát",
+   "status": "unverified"
+  },
+  "pause": {
+   "en": "Pause",
+   "vi": "Tạm dừng",
+   "status": "unverified"
+  },
+  "play-outline": {
+   "en": "Play (outline)",
+   "vi": "Phát (viền)",
+   "status": "unverified"
+  },
+  "pause-outline": {
+   "en": "Pause (outline)",
+   "vi": "Tạm dừng (viền)",
+   "status": "unverified"
+  },
+  "comment-add": {
+   "en": "New comment",
+   "vi": "Chú thích mới",
+   "status": "unverified"
+  },
+  "comments": {
+   "en": "Comments",
+   "vi": "Chú thích",
+   "status": "unverified"
+  },
+  "reply": {
+   "en": "Reply",
+   "vi": "Trả lời",
+   "status": "unverified"
+  },
+  "reply-all": {
+   "en": "Reply all",
+   "vi": "Trả lời tất cả",
+   "status": "unverified"
+  },
+  "reopen": {
+   "en": "Reopen",
+   "vi": "Mở lại",
+   "status": "unverified"
+  },
+  "at-sign": {
+   "en": "Mention",
+   "vi": "Nhắc đến",
+   "status": "unverified"
+  },
+  "bell": {
+   "en": "Notifications",
+   "vi": "Thông báo",
+   "status": "unverified"
+  },
+  "bell-off": {
+   "en": "Notifications off",
+   "vi": "Tắt thông báo",
+   "status": "unverified"
+  },
+  "cursor": {
+   "en": "Cursor",
+   "vi": "Con trỏ",
+   "status": "unverified"
+  },
+  "hand": {
+   "en": "Hand",
+   "vi": "Bàn tay",
+   "status": "unverified"
+  },
+  "follow": {
+   "en": "Follow",
+   "vi": "Theo dõi",
+   "status": "unverified"
+  },
+  "presence": {
+   "en": "Presence",
+   "vi": "Trạng thái hiện diện",
+   "status": "unverified"
+  },
+  "more-vertical": {
+   "en": "More options",
+   "vi": "Tùy chọn khác",
+   "status": "unverified"
+  },
+  "chevrons-up-down": {
+   "en": "Expand or collapse",
+   "vi": "Bung rộng hoặc thu gọn",
+   "status": "unverified"
+  },
+  "chevrons-left": {
+   "en": "Double chevron left",
+   "vi": "Dấu mũi tên kép trái",
+   "status": "unverified"
+  },
+  "chevrons-right": {
+   "en": "Double chevron right",
+   "vi": "Dấu mũi tên kép phải",
+   "status": "unverified"
+  },
+  "expand": {
+   "en": "Expand",
+   "vi": "Bung rộng",
+   "status": "unverified"
+  },
+  "collapse": {
+   "en": "Collapse",
+   "vi": "Thu gọn",
+   "status": "unverified"
+  },
+  "sun": {
+   "en": "Sun",
+   "vi": "Mặt trời",
+   "status": "unverified"
+  },
+  "moon": {
+   "en": "Moon",
+   "vi": "Mặt trăng",
+   "status": "unverified"
+  },
+  "help-circle": {
+   "en": "Help",
+   "vi": "Trợ giúp",
+   "status": "unverified"
+  },
+  "thumbs-up": {
+   "en": "Like",
+   "vi": "Thích",
+   "status": "unverified"
+  },
+  "palette": {
+   "en": "Palette",
+   "vi": "Bảng màu",
+   "status": "unverified"
+  },
+  "droplet": {
+   "en": "Droplet",
+   "vi": "Giọt nước",
+   "status": "unverified"
+  },
+  "mic": {
+   "en": "Microphone",
+   "vi": "Micrô",
+   "status": "unverified"
+  },
+  "mic-off": {
+   "en": "Microphone off",
+   "vi": "Tắt micrô",
+   "status": "unverified"
+  },
+  "keyboard": {
+   "en": "Keyboard",
+   "vi": "Bàn phím",
+   "status": "unverified"
+  },
+  "translate": {
+   "en": "Translate",
+   "vi": "Dịch",
+   "status": "unverified"
+  },
+  "send": {
+   "en": "Send",
+   "vi": "Gửi",
+   "status": "unverified"
+  },
+  "inbox": {
+   "en": "Inbox",
+   "vi": "Hộp thư đến",
+   "status": "unverified"
+  },
+  "activity": {
+   "en": "Activity",
+   "vi": "Hoạt động",
+   "status": "unverified"
+  },
+  "panel-right-open": {
+   "en": "Open right panel",
+   "vi": "Mở ngăn phải",
+   "status": "unverified"
+  },
+  "panel-right-close": {
+   "en": "Close right panel",
+   "vi": "Đóng ngăn phải",
+   "status": "unverified"
+  },
+  "layout-grid": {
+   "en": "Grid",
+   "vi": "Lưới",
+   "status": "unverified"
+  },
+  "sort": {
+   "en": "Sort",
+   "vi": "Sắp xếp",
+   "status": "unverified"
+  },
+  "lasso": {
+   "en": "Lasso",
+   "vi": "Thòng lọng",
+   "status": "unverified"
+  },
+  "mic-outline": {
+   "en": "Microphone (outline)",
+   "vi": "Micrô (viền)",
+   "status": "unverified"
+  },
+  "thumbs-up-outline": {
+   "en": "Like (outline)",
+   "vi": "Thích (viền)",
+   "status": "unverified"
+  },
+  "comment-delete": {
+   "en": "Delete comment",
+   "vi": "Xóa chú thích",
+   "status": "unverified"
+  },
+  "rotate-page": {
+   "en": "Rotate page",
+   "vi": "Xoay trang",
+   "status": "unverified"
+  },
+  "insert-page": {
+   "en": "Insert page",
+   "vi": "Chèn trang",
+   "status": "unverified"
+  },
+  "delete-page": {
+   "en": "Delete page",
+   "vi": "Xóa trang",
+   "status": "unverified"
+  },
+  "extract-pages": {
+   "en": "Extract pages",
+   "vi": "Trích xuất trang",
+   "status": "unverified"
+  },
+  "merge-files": {
+   "en": "Merge files",
+   "vi": "Phối tệp",
+   "status": "unverified"
+  },
+  "split-file": {
+   "en": "Split file",
+   "vi": "Tách tệp",
+   "status": "unverified"
+  },
+  "page-thumbnails": {
+   "en": "Page thumbnails",
+   "vi": "Hình thu nhỏ trang",
+   "status": "unverified"
+  },
+  "annotate-underline": {
+   "en": "Underline text",
+   "vi": "Gạch dưới văn bản",
+   "status": "unverified"
+  },
+  "annotate-strikeout": {
+   "en": "Strike out text",
+   "vi": "Gạch bỏ văn bản",
+   "status": "unverified"
+  },
+  "sticky-note": {
+   "en": "Sticky note",
+   "vi": "Ghi chú dán",
+   "status": "unverified"
+  },
+  "draw": {
+   "en": "Draw",
+   "vi": "Vẽ",
+   "status": "unverified"
+  },
+  "annotate-text": {
+   "en": "Add text",
+   "vi": "Thêm văn bản",
+   "status": "unverified"
+  },
+  "stamp": {
+   "en": "Stamp",
+   "vi": "Con dấu",
+   "status": "unverified"
+  },
+  "redact": {
+   "en": "Redact",
+   "vi": "Che thông tin",
+   "status": "unverified"
+  },
+  "form-text-field": {
+   "en": "Text field",
+   "vi": "Trường văn bản",
+   "status": "unverified"
+  },
+  "form-checkbox": {
+   "en": "Check box",
+   "vi": "Hộp kiểm",
+   "status": "unverified"
+  },
+  "form-radio": {
+   "en": "Option button",
+   "vi": "Nút tùy chọn",
+   "status": "unverified"
+  },
+  "form-dropdown": {
+   "en": "Drop-down list",
+   "vi": "Danh sách thả xuống",
+   "status": "unverified"
+  },
+  "scan-text": {
+   "en": "Recognize text",
+   "vi": "Nhận dạng văn bản",
+   "status": "unverified"
+  },
+  "compare": {
+   "en": "Compare",
+   "vi": "So sánh",
+   "status": "unverified"
+  },
+  "document-outline": {
+   "en": "Document outline",
+   "vi": "Dàn ý tài liệu",
+   "status": "unverified"
+  },
+  "page-first": {
+   "en": "First page",
+   "vi": "Trang đầu tiên",
+   "status": "unverified"
+  },
+  "page-last": {
+   "en": "Last page",
+   "vi": "Trang cuối cùng",
+   "status": "unverified"
+  },
+  "measure": {
+   "en": "Measure",
+   "vi": "Đo",
+   "status": "unverified"
+  },
+  "annotate-squiggly": {
+   "en": "Squiggly underline",
+   "vi": "Gạch dưới lượn sóng",
+   "status": "unverified"
+  },
+  "form-combo-box": {
+   "en": "Combo box",
+   "vi": "Hộp tổ hợp",
+   "status": "unverified"
+  },
+  "signature-field": {
+   "en": "Signature field",
+   "vi": "Trường chữ ký",
+   "status": "unverified"
+  },
+  "view-continuous": {
+   "en": "Continuous view",
+   "vi": "Dạng xem liên tục",
+   "status": "unverified"
+  },
+  "view-two-pages": {
+   "en": "Two pages",
+   "vi": "Hai trang",
+   "status": "unverified"
+  },
+  "view-two-pages-cover": {
+   "en": "Two pages with cover",
+   "vi": "Hai trang có bìa",
+   "status": "unverified"
+  },
+  "layers": {
+   "en": "Layers",
+   "vi": "Lớp",
+   "status": "unverified"
+  },
+  "blocks": {
+   "en": "Blocks",
+   "vi": "Khối",
+   "status": "unverified"
+  },
+  "grip": {
+   "en": "Grip",
+   "vi": "Tay nắm",
+   "status": "unverified"
+  },
+  "eye-off": {
+   "en": "Hidden",
+   "vi": "Ẩn",
+   "status": "unverified"
+  },
+  "unlock": {
+   "en": "Unlock",
+   "vi": "Mở khóa",
+   "status": "unverified"
+  },
+  "duplicate": {
+   "en": "Duplicate",
+   "vi": "Nhân đôi",
+   "status": "unverified"
+  },
+  "align-left": {
+   "en": "Align left",
+   "vi": "Căn trái",
+   "status": "unverified"
+  },
+  "align-center": {
+   "en": "Center",
+   "vi": "Căn giữa",
+   "status": "unverified"
+  },
+  "align-right": {
+   "en": "Align right",
+   "vi": "Căn phải",
+   "status": "unverified"
+  },
+  "pan": {
+   "en": "Pan",
+   "vi": "Kéo dịch",
+   "status": "unverified"
+  },
+  "fit-screen": {
+   "en": "Fit to screen",
+   "vi": "Vừa màn hình",
+   "status": "unverified"
+  },
+  "page-break": {
+   "en": "Page break",
+   "vi": "Ngắt trang",
+   "status": "unverified"
+  },
+  "publish": {
+   "en": "Publish",
+   "vi": "Phát hành",
+   "status": "unverified"
+  },
+  "template": {
+   "en": "Template",
+   "vi": "Mẫu",
+   "status": "unverified"
+  },
+  "versions": {
+   "en": "Versions",
+   "vi": "Phiên bản",
+   "status": "unverified"
+  },
+  "section": {
+   "en": "Section",
+   "vi": "Phần",
+   "status": "unverified"
+  },
+  "text": {
+   "en": "Text",
+   "vi": "Văn bản",
+   "status": "unverified"
+  },
+  "form": {
+   "en": "Form",
+   "vi": "Biểu mẫu",
+   "status": "unverified"
+  },
+  "layers-outline": {
+   "en": "Layers (outline)",
+   "vi": "Lớp (viền)",
+   "status": "unverified"
+  },
+  "eq-fraction": {
+   "en": "Fraction",
+   "vi": "Phân số",
+   "status": "unverified"
+  },
+  "eq-script": {
+   "en": "Script",
+   "vi": "Chỉ số",
+   "status": "unverified"
+  },
+  "eq-radical": {
+   "en": "Radical",
+   "vi": "Căn thức",
+   "status": "unverified"
+  },
+  "eq-integral": {
+   "en": "Integral",
+   "vi": "Tích phân",
+   "status": "unverified"
+  },
+  "eq-bracket": {
+   "en": "Bracket",
+   "vi": "Dấu ngoặc",
+   "status": "unverified"
+  },
+  "eq-accent": {
+   "en": "Accent",
+   "vi": "Dấu phụ",
+   "status": "unverified"
+  },
+  "eq-limit": {
+   "en": "Limit",
+   "vi": "Giới hạn",
+   "status": "unverified"
+  },
+  "eq-operator": {
+   "en": "Operator",
+   "vi": "Toán tử",
+   "status": "unverified"
+  },
+  "eq-matrix": {
+   "en": "Matrix",
+   "vi": "Ma trận",
+   "status": "unverified"
+  },
+  "new": {
+   "en": "New",
+   "vi": "Mới",
+   "status": "unverified"
+  },
+  "projects": {
+   "en": "Projects",
+   "vi": "Dự án",
+   "status": "unverified"
+  },
+  "files": {
+   "en": "Files",
+   "vi": "Tệp",
+   "status": "unverified"
+  },
+  "agent": {
+   "en": "Agent",
+   "vi": "Tác nhân",
+   "status": "unverified"
+  },
+  "packages": {
+   "en": "Packages",
+   "vi": "Gói",
+   "status": "unverified"
+  },
+  "share": {
+   "en": "Share",
+   "vi": "Chia sẻ",
+   "status": "unverified"
+  },
+  "rollback": {
+   "en": "Roll back",
+   "vi": "Quay lui",
+   "status": "unverified"
+  },
+  "version": {
+   "en": "Version",
+   "vi": "Phiên bản",
+   "status": "unverified"
+  },
+  "logs": {
+   "en": "Logs",
+   "vi": "Nhật ký",
+   "status": "unverified"
+  },
+  "backup": {
+   "en": "Backup",
+   "vi": "Sao lưu",
+   "status": "unverified"
+  },
+  "env": {
+   "en": "Environment variables",
+   "vi": "Biến môi trường",
+   "status": "unverified"
+  },
+  "doctor": {
+   "en": "Diagnostics",
+   "vi": "Chẩn đoán",
+   "status": "unverified"
+  },
+  "cpu": {
+   "en": "Processor",
+   "vi": "Bộ xử lý",
+   "status": "unverified"
+  },
+  "ram": {
+   "en": "Memory",
+   "vi": "Bộ nhớ",
+   "status": "unverified"
+  },
+  "jobs": {
+   "en": "Jobs",
+   "vi": "Tác vụ",
+   "status": "unverified"
+  },
+  "graph": {
+   "en": "Graph",
+   "vi": "Đồ thị",
+   "status": "unverified"
+  },
+  "proxy": {
+   "en": "Proxy",
+   "vi": "Proxy",
+   "status": "unverified"
+  },
+  "cache": {
+   "en": "Cache",
+   "vi": "Bộ nhớ đệm",
+   "status": "unverified"
+  },
+  "bucket": {
+   "en": "Storage bucket",
+   "vi": "Kho lưu trữ",
+   "status": "unverified"
+  },
+  "registry": {
+   "en": "Registry",
+   "vi": "Sổ đăng ký",
+   "status": "unverified"
+  },
+  "all-files": {
+   "en": "All files",
+   "vi": "Tất cả tệp",
+   "status": "unverified"
+  },
+  "public": {
+   "en": "Public",
+   "vi": "Công khai",
+   "status": "unverified"
+  },
+  "icons-view": {
+   "en": "Icons view",
+   "vi": "Dạng xem biểu tượng",
+   "status": "unverified"
+  },
+  "list-view": {
+   "en": "List view",
+   "vi": "Dạng xem danh sách",
+   "status": "unverified"
+  },
+  "columns-view": {
+   "en": "Columns view",
+   "vi": "Dạng xem cột",
+   "status": "unverified"
+  },
+  "gallery-view": {
+   "en": "Gallery view",
+   "vi": "Dạng xem bộ sưu tập",
+   "status": "unverified"
+  },
+  "small-tiles": {
+   "en": "Small tiles",
+   "vi": "Ô nhỏ",
+   "status": "unverified"
+  },
+  "large-tiles": {
+   "en": "Large tiles",
+   "vi": "Ô lớn",
+   "status": "unverified"
+  },
+  "command-key": {
+   "en": "Command key",
+   "vi": "Phím Command",
+   "status": "unverified"
+  },
+  "shift-key": {
+   "en": "Shift key",
+   "vi": "Phím Shift",
+   "status": "unverified"
+  },
+  "spreadsheet": {
+   "en": "Spreadsheet",
+   "vi": "Bảng tính",
+   "status": "unverified"
+  },
+  "presentation": {
+   "en": "Presentation",
+   "vi": "Bản trình bày",
+   "status": "unverified"
+  }
+ }
+}

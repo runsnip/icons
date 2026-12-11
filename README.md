@@ -227,6 +227,22 @@ which a set that recolours and resizes every icon would invite people to break; 
 as one on the logo, which RunSnip cannot give; and a logo changes when its owner says so. An app that shows one — a
 "Sign in with Google" button — uses the owner's own asset, as the owner's guidelines ask.
 
+## Names in each language
+
+`@runsnip/icons/names` gives each icon a person picks a name in English and in Vietnamese, keyed by its file name:
+what a picker shows (a tooltip, an accessible name, what a search finds) and the alternative text an app writes when
+it puts the icon in a document. The brand, app and file-kind marks are names of their own and have none.
+
+```ts
+import { ICON_NAMES, iconName } from "@runsnip/icons/names";
+
+iconName("arrow-right", "vi"); // "Mũi tên phải"
+iconName("arrow-right");       // "Arrow right" (English for any other language)
+```
+
+Each Vietnamese name is listed in `names-glossary.json` with its status: "unverified" until a source (Microsoft's
+terminology, a support page) is found, then "verified" with that source written beside it.
+
 ## Releasing
 
 1. Bump `version` in `package.json` and `package-lock.json`, add a "What <version> added" section below, and run
@@ -260,7 +276,8 @@ one 0.4.0 shipped.
 ## Adding an icon
 
 Write `icons/<name>.ts` (its drawing, with SVG's attribute names), list it in `icons.json`, run `npm run generate`
-(index, dynamic loading, the React components), and record the new hash the tests ask for.
+(index, dynamic loading, the React components), and record the new hash the tests ask for. An icon a person picks
+also gets its names in `names.ts` and `names-glossary.json`; a test refuses one without them.
 
 ## Licence
 

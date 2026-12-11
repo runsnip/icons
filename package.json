@@ -50,6 +50,11 @@
       "types": "./dist/render.d.ts",
       "default": "./dist/render.js"
     },
+    "./names": {
+      "@runsnip/source": "./names.ts",
+      "types": "./dist/names.d.ts",
+      "default": "./dist/names.js"
+    },
     "./dynamic": {
       "@runsnip/source": "./dynamic.ts",
       "types": "./dist/dynamic.d.ts",

@@ -74,7 +74,7 @@ const browserNames = [head,
   ""].join("\n");
 
 /* Every icon an entry of its own, so `@runsnip/icons/icons/<name>` is one small file and a dynamic import one chunk. */
-const entries = { index: "index.ts", dynamic: "dynamic.ts", render: "render.ts", "react/index": "react/index.ts", "react/dynamic": "react/dynamic.tsx" };
+const entries = { index: "index.ts", dynamic: "dynamic.ts", render: "render.ts", names: "names.ts", "react/index": "react/index.ts", "react/dynamic": "react/dynamic.tsx" };
 for (const i of all) entries[`icons/${i.file}`] = `icons/${i.file}.ts`;
 
 /*
